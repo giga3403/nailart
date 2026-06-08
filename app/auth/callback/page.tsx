@@ -12,7 +12,7 @@ export default function AuthCallbackPage() {
       try {
         const { data: { session } } = await supabase.auth.getSession();
         if (session) {
-          router.push("/");
+          router.push("/dashboard");
         } else {
           router.push("/auth");
         }

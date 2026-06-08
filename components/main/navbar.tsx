@@ -72,7 +72,7 @@ export default function Navbar() {
         {/* ── Right : CTA Button ── */}
         <div className="flex items-center gap-3">
           <a
-            href={user ? "/" : "/auth"}
+            href={user ? "/dashboard" : "/auth"}
             className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold
                        bg-gradient-to-r from-sky-500 to-indigo-500
                        text-white shadow-[0_0_16px_rgba(56,189,248,0.35)]
@@ -145,7 +145,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href={user ? "/" : "/auth"}
+            href={user ? "/dashboard" : "/auth"}
             onClick={() => setMobileOpen(false)}
             className="mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-lg text-sm font-semibold
                        bg-gradient-to-r from-sky-500 to-indigo-500 text-white active:scale-95 transition-all duration-200"
